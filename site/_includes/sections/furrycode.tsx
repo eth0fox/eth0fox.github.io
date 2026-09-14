@@ -1,6 +1,6 @@
 import { Fragment, jsx } from "jsxxg";
 
-const FURRYCODE = "FCF3acdfmrsw A- C>+ D H++ M++ P+ R T+ W- Z Sp+++ RLRLCT a cm+++$ d++ e+ f++ h*>-- iwf+++ j p--- sm++";
+const FURRYCODE = "FCF3acdfmrsw A- C+ D H++ M++ P+ R T+ W- Z Sp+++ RLRLCT a cm+++$ d++ e+ f++ h*>-- iwf+++ j p--- sm++";
 
 export const Furrycode = () => <>
     <code>{FURRYCODE}</code>
@@ -33,7 +33,7 @@ export const Furrycode = () => <>
                 <tr>
                     <th><b>C</b>onventions</th>
                     <td>
-                        I've been to one (CFz 2026), but plan on attending many more (currently: EF30 (Hamburg DE, August 2026)) (<code>&gt;+</code>)
+                        I've been to several (CFz 2026, EF30), but plan on attending many more. (<code>+</code>)
                     </td>
                 </tr>
                 <tr>
