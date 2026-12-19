@@ -1,6 +1,6 @@
 ---
 layout: post
-category: post
+category: hidden
 tags:
   - identity
   - furry
